@@ -29,7 +29,7 @@ its own instantaneous rest frame. Rest frame is different from **coordinate
 acceleration**, which is acceleration in a fixed coordinate system. For example,
 an accelerometer at rest on the surface of the Earth will measure an
 acceleration due to Earth gravity, straight upwards. Accelerometer has lots of
-health related applications [[ref:sun2010activity]] [[ref:zainudin2017monitoring]]
+health related applications [1,2]
 
 Here we are using the accelerometer for recording the information regarding the
 balance, gait, motion and pedometer information. The detail on how and why these
@@ -63,28 +63,8 @@ bibliography:Welcome-Page.bib
 
 
 * References
-** Articles
-** Inproceedings
-*** Activity recognition on an accelerometer embedded mobile phone with varying positions and orientations :ignore:
-:PROPERTIES:
-:title: Activity recognition on an accelerometer embedded mobile phone with varying positions and orientations
-:btype: inproceedings
-:CUSTOM_ID: sun2010activity
-:author: Sun, Lin and Zhang, Daqing and Li, Bin and Guo, Bin and Li, Shijian
-:booktitle: International conference on ubiquitous intelligence and computing
-:pages: 548--562
-:year: 2010
-:organization: Springer
-:END:
-*** Monitoring daily fitness activity using accelerometer sensor fusion :ignore:
-:PROPERTIES:
-:title: Monitoring daily fitness activity using accelerometer sensor fusion
-:btype: inproceedings
-:CUSTOM_ID: zainudin2017monitoring
-:author: Zainudin, MN Shah and Sulaiman, Md Nasir and Mustapha, Norwati and Perumal, Thinagaran
-:booktitle: 2017 IEEE International Symposium on Consumer Electronics (ISCE)
-:pages: 35--36
-:year: 2017
-:organization: IEE
-:END:
+
+1. [[https://link.springer.com/chapter/10.1007/978-3-642-16355-5_42][Activity recognition on an accelerometer embedded mobile phone with varying positions and orientations]]
+2. [[https://ieeexplore.ieee.org/abstract/document/8355540][Monitoring daily fitness activity using accelerometer sensor fusion]]
+
 
