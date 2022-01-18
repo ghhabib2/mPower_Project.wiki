@@ -29,7 +29,7 @@ its own instantaneous rest frame. Rest frame is different from **coordinate
 acceleration**, which is acceleration in a fixed coordinate system. For example,
 an accelerometer at rest on the surface of the Earth will measure an
 acceleration due to Earth gravity, straight upwards. Accelerometer has lots of
-health related applications [[cite:&zainudin2017monitoring;&sun2010activity]].
+health related applications [[#sun2010activity]] [[zainudin2017monitoring]]
 
 Here we are using the accelerometer for recording the information regarding the
 balance, gait, motion and pedometer information. The detail on how and why these
