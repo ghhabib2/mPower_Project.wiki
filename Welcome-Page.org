@@ -52,17 +52,15 @@ data collected is described [[file:Accelerometer.org][here]]
 :CUSTOM_ID: c_w:s3:ss2
 :END:
 
-** Voice
+** Memory
 :PROPERTIES:
 :CUSTOM_ID: c_w:s3:ss3
 :END:
 
-
-# Referencing
-# ===========================
-bibliographystyle:abbrvnat
-bibliography:Welcome-Page.bib
-
+** Voice
+:PROPERTIES:
+:CUSTOM_ID: c_w:s3:ss4
+:END:
 
 * References
 
