@@ -66,14 +66,13 @@ bibliography:Welcome-Page.bib
 
 * References
 
-1. [[https://link.springer.com/chapter/10.1007/978-3-642-16355-5_42][Activity recognition on an accelerometer embedded mobile phone with varying
-   positions and orientations]]
-   :PROPERTIES:
-   :CUSTOM_ID: r_1
-   :END:
-2. [[https://ieeexplore.ieee.org/abstract/document/8355540][Monitoring daily fitness activity using accelerometer sensor fusion]]
-   :PROPERTIES:
-   :CUSTOM_ID: r_2
-   :END:
+** 1. [[https://link.springer.com/chapter/10.1007/978-3-642-16355-5_42][Activity recognition on an accelerometer embedded mobile phone with varying positions and orientations]]
+:PROPERTIES:
+:CUSTOM_ID: r_1
+:END:
+** 2. [[https://ieeexplore.ieee.org/abstract/document/8355540][Monitoring daily fitness activity using accelerometer sensor fusion]]
+:PROPERTIES:
+:CUSTOM_ID: r_2
+:END:
 
 
