@@ -2,26 +2,43 @@
 
 
 * Introduction
-
+:PROPERTIES:
+:CUSTOM_ID: c_w:s1
+:END:
 
 
 
 
 * Parkinson Disease
-
+:PROPERTIES:
+:CUSTOM_ID: c_w:s2
+:END:
 
 
 
 
 
 * PD related sensors information
-
+:PROPERTIES:
+:CUSTOM_ID: c_w:s3
+:END:
 
 ** Accelerometer
+:PROPERTIES:
+:CUSTOM_ID: c_w:s3:ss1
+:END:
 
 ** Motion
+:PROPERTIES:
+:CUSTOM_ID: c_w:s3:ss1
+:END:
 
 ** Tapping
+:PROPERTIES:
+:CUSTOM_ID: c_w:s3:ss2
+:END:
 
 ** Voice
-
+:PROPERTIES:
+:CUSTOM_ID: c_w:s3:ss3
+:END:
