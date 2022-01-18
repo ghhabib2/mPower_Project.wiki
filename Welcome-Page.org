@@ -33,7 +33,7 @@ health related applications [1,2]
 
 Here we are using the accelerometer for recording the information regarding the
 balance, gait, motion and pedometer information. The detail on how and why these
-data collected is described [[./accelerometer.org][here]].
+data collected is described [[Accelerometer.org][here]]
 
 ** Accelerometer
 :PROPERTIES:
