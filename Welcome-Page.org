@@ -23,22 +23,24 @@
 :CUSTOM_ID: c_w:s3
 :END:
 
+
+
+** Accelerometer
+:PROPERTIES:
+:CUSTOM_ID: c_w:s3:ss1
+:END:
+
 An accelerometer is a tool that measures proper acceleration. Proper
 acceleration is the acceleration - the rate of change of velocity 1 of a body in
 its own instantaneous rest frame. Rest frame is different from **coordinate
 acceleration**, which is acceleration in a fixed coordinate system. For example,
 an accelerometer at rest on the surface of the Earth will measure an
 acceleration due to Earth gravity, straight upwards. Accelerometer has lots of
-health related applications [1,2]
+health related applications [[[#r_1][1]],[[#r_2][2]]]
 
 Here we are using the accelerometer for recording the information regarding the
 balance, gait, motion and pedometer information. The detail on how and why these
 data collected is described [[file:Accelerometer.org][here]]
-
-** Accelerometer
-:PROPERTIES:
-:CUSTOM_ID: c_w:s3:ss1
-:END:
 
 ** Motion
 :PROPERTIES:
@@ -64,7 +66,14 @@ bibliography:Welcome-Page.bib
 
 * References
 
-1. [[https://link.springer.com/chapter/10.1007/978-3-642-16355-5_42][Activity recognition on an accelerometer embedded mobile phone with varying positions and orientations]]
+1. [[https://link.springer.com/chapter/10.1007/978-3-642-16355-5_42][Activity recognition on an accelerometer embedded mobile phone with varying
+   positions and orientations]]
+   :PROPERTIES:
+   :CUSTOM_ID: r_1
+   :END:
 2. [[https://ieeexplore.ieee.org/abstract/document/8355540][Monitoring daily fitness activity using accelerometer sensor fusion]]
+   :PROPERTIES:
+   :CUSTOM_ID: r_2
+   :END:
 
 
