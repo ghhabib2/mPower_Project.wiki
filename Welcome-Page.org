@@ -16,14 +16,10 @@
 
 
 
-
-
 * PD related sensors information
 :PROPERTIES:
 :CUSTOM_ID: c_w:s3
 :END:
-
-
 
 ** Accelerometer
 :PROPERTIES:
@@ -31,7 +27,7 @@
 :END:
 
 An accelerometer is a tool that measures proper acceleration. Proper
-acceleration is the acceleration - the rate of change of velocity 1 of a body in
+acceleration is the acceleration - the rate of change of velocity of a body in
 its own instantaneous rest frame. Rest frame is different from **coordinate
 acceleration**, which is acceleration in a fixed coordinate system. For example,
 an accelerometer at rest on the surface of the Earth will measure an
@@ -42,25 +38,57 @@ Here we are using the accelerometer for recording the information regarding the
 balance, gait, motion and pedometer information. The detail on how and why these
 data collected is described [[file:Accelerometer.org][here]]
 
+** TODO Gyroscope
+
+** TODO Elec-tromyographic (EMG)
+
+
+* Tasks related to PD monitoring
+
+
 ** Motion
 :PROPERTIES:
 :CUSTOM_ID: c_w:s3:ss1
 :END:
+
+
+Motion monitoring is one of the effective methods to continuously  evaluate and
+measure the status of PD patients. It can be recorded using the information
+collected form accelerometer as well as gyroscope of the smartphone. This
+information will be used to collect the kinematic features which later be used
+for evaluation using ML or optimization based methods [[[#r_3][3]]]. We describe the process
+for collection of motion data as well as the list of features to be collected [[file:Motion.org][here]]. 
+
 
 ** Tapping
 :PROPERTIES:
 :CUSTOM_ID: c_w:s3:ss2
 :END:
 
+Bradykinesia means slowness of movement, and it is one of the cardinal symptoms
+of Parkinson’s. You must have bradykinesia plus either tremor or rigidity for a
+Parkinson’s diagnosis to be considered [[[#r_4][4]]]. Screen Tapping is one of the methods
+for evaluation of the PD subjects status. Its not only provide information about
+the accuracy of the tapped position, but also provide accurate information about
+the intervals that tapping happens. This data can be used as a signal for
+feature extraction which later applied in the process of evaluation/severity
+estimation [[[#r_5][5]]]. The feature extraction process as well as the list of feature
+extracted described [[file:Tapping.org][here]].
+
 ** Memory
 :PROPERTIES:
 :CUSTOM_ID: c_w:s3:ss3
 :END:
 
+ The features extracted related to visual working memory has been described [[file:Memory.org][here]].
+
 ** Voice
 :PROPERTIES:
 :CUSTOM_ID: c_w:s3:ss4
 :END:
+
+
+The feature extracted from voice sample has been described [[file:Voice.org][here]].
 
 * References
 
@@ -72,5 +100,15 @@ data collected is described [[file:Accelerometer.org][here]]
 :PROPERTIES:
 :CUSTOM_ID: r_2
 :END:
-
-
+** 3. [[https://pubmed.ncbi.nlm.nih.gov/25208729/][Motion Sensor Dyskinesia AssessmentDuring Activities of Daily Living]]
+:PROPERTIES:
+:CUSTOM_ID: r_3
+:END:
+** 4. [[https://ieeexplore.ieee.org/abstract/document/5627775][A comprehensive motor symptom monitoring and management system: The bradykinesia case]]
+:PROPERTIES:
+:CUSTOM_ID: r_4
+:END:
+** 5. [[https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0158852][ A validation study of a smartphone-based finger tapping application for quantitative assessment of bradykinesia in Parkinson's disease]]
+:PROPERTIES:
+:CUSTOM_ID: r_5
+:END:
