@@ -119,11 +119,11 @@ The feature extracted from voice sample has been described [[file:Voice.org][her
 :PROPERTIES:
 :CUSTOM_ID: r_5
 :END:
-** [[https://bmcneurol.biomedcentral.com/articles/10.1186/s12883-021-02366-7][Impairment of the visuospatial working memory in the patients with Parkinson’s Disease: an fMRI study]]
+** 6. [[https://bmcneurol.biomedcentral.com/articles/10.1186/s12883-021-02366-7][Impairment of the visuospatial working memory in the patients with Parkinson’s Disease: an fMRI study]]
 :PROPERTIES:
 :CUSTOM_ID: r_6
 :END:
-** [[https://ieeexplore.ieee.org/document/6126094][Novel Speech Signal Processing Algorithms for High-Accuracy Classification of Parkinson's Disease]]
+** 7. [[https://ieeexplore.ieee.org/document/6126094][Novel Speech Signal Processing Algorithms for High-Accuracy Classification of Parkinson's Disease]]
 :PROPERTIES:
 :CUSTOM_ID: r_7
 :END:
