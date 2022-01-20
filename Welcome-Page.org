@@ -38,10 +38,6 @@ Here we are using the accelerometer for recording the information regarding the
 balance, gait, motion and pedometer information. The detail on how and why these
 data collected is described [[file:Accelerometer.org][here]]
 
-** TODO Gyroscope
-
-** TODO Elec-tromyographic (EMG)
-
 
 * Tasks related to PD monitoring
 
@@ -80,13 +76,24 @@ extracted described [[file:Tapping.org][here]].
 :CUSTOM_ID: c_w:s3:ss3
 :END:
 
- The features extracted related to visual working memory has been described [[file:Memory.org][here]].
+Given that Parkinson’s disease broadly affects frontostriatal circuitry, it is
+not surprising that the disorder is associated with reduction of working memory.
+Therefore, having dedicated test to evaluate the status of the visual memory.
+Therefore ~mPower~ designed a dedicated game for evaluation of how memory is
+working. It is based on the interaction user has with touch screen on how fast
+and accurate a subject can detect what he observed just a few seconds before [[[#r_6][6]]].The
+features extracted related to visual working memory has been described [[file:Memory.org][here]].
 
 ** Voice
 :PROPERTIES:
 :CUSTOM_ID: c_w:s3:ss4
 :END:
 
+
+articulation disorders are very common in the early stages of PD and can be
+predicted using vocal biomarkers. Therefore another tool for remote monitoring
+of patients with PD is using the voice sample. This is also implemented as group
+of tasks a user should fulfill to complete a session of monitoring [[[#r_7][7]]].
 
 The feature extracted from voice sample has been described [[file:Voice.org][here]].
 
@@ -111,4 +118,12 @@ The feature extracted from voice sample has been described [[file:Voice.org][her
 ** 5. [[https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0158852][ A validation study of a smartphone-based finger tapping application for quantitative assessment of bradykinesia in Parkinson's disease]]
 :PROPERTIES:
 :CUSTOM_ID: r_5
+:END:
+** [[https://bmcneurol.biomedcentral.com/articles/10.1186/s12883-021-02366-7][Impairment of the visuospatial working memory in the patients with Parkinson’s Disease: an fMRI study]]
+:PROPERTIES:
+:CUSTOM_ID: r_6
+:END:
+** [[https://ieeexplore.ieee.org/document/6126094][Novel Speech Signal Processing Algorithms for High-Accuracy Classification of Parkinson's Disease]]
+:PROPERTIES:
+:CUSTOM_ID: r_7
 :END:
